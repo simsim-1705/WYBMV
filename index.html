@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Ma Valentine 💖</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: pink;
+      text-align: center;
+      padding-top: 100px;
+    }
+    button {
+      font-size: 20px;
+      padding: 15px 30px;
+      margin: 10px;
+      border-radius: 10px;
+      border: none;
+      cursor: pointer;
+    }
+    #no {
+      position: absolute;
+    }
+  </style>
+</head>
+<body>
+  <h1>💘 Veux-tu être ma Valentine ? 💘</h1>
+  <button onclick="alert('Je t’aime ❤️')">Oui 😍</button>
+  <button id="no" onmouseover="moveNo()">Non 🙃</button>
+
+  <script>
+    function moveNo() {
+      document.getElementById("no").style.top = Math.random()*80 + "%";
+      document.getElementById("no").style.left = Math.random()*80 + "%";
+    }
+  </script>
+</body>
+</html>
